@@ -13,9 +13,10 @@ Alright, let's get to it!
 
 ## Custom key bindings for nvTrev :)
 - `<leader>pv` - UNBOUND
-- `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
-- `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
-- `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+- Telescope
+    - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
+    - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
+    - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
 - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
 - `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
 - `<C-h>` UNBOUND
