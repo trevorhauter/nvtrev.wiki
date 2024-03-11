@@ -12,6 +12,13 @@ Alright, let's get to it!
 - `<S-e> = shift + e
 
 ## Custom key bindings for nvTrev :)
+- `<leader>pv` - Exit the file and explore the file tree using netrw (nvims default file tree viewer)
 - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
 - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
 - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+- `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
+- `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
+- `<C-h>` Opens file 1 on the harpoon list
+- `<C-t>` Opens file 2 on the harpoon list
+- `<C-n>` Opens file 3 on the harpoon list
+- `<C-s>` Opens file 4 on the harpoon list
