@@ -12,7 +12,7 @@ Alright, let's get to it!
 - `<S-e>` = shift + e
 
 ## Custom key bindings for nvTrev :)
-- `<leader>pv` - Exit the file and explore the file tree using netrw (nvims default file tree viewer)
+- `<leader>pv` - UNBOUND
 - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
 - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
 - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
@@ -25,6 +25,7 @@ Alright, let's get to it!
 - `<C-n>` - Toggles nvim tree (https://github.com/nvim-tree/nvim-tree.lua?tab=readme-ov-file#commands)
 - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
 - `<C-t>` collapses the nvim tree recursively. 
+- `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
