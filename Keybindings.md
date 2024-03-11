@@ -24,7 +24,7 @@ Alright, let's get to it!
 - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
 - `<C-n>` - Toggles nvim tree (https://github.com/nvim-tree/nvim-tree.lua?tab=readme-ov-file#commands)
 - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
-- `<C-t>collapses the nvim tree recursively. 
+- `<C-t>` collapses the nvim tree recursively. 
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
