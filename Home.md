@@ -1,1 +1,5 @@
-Welcome to the nvtrev wiki! This isn't close to finish yet. I'm still tweaking my config so focusing on that first. I'll be adding bits and pieces as I go.
+Welcome to the nvtrev wiki! This is incomplete at the moment. Here's what we have so far
+
+- [Installing new plugins](https://github.com/trevorhauter/nvtrev/wiki/Installing-new-plugins)
+- [Keybindings](https://github.com/trevorhauter/nvtrev/wiki/Keybindings) (This is the only thing really fleshed out atm)
+- [Toubleshooting](https://github.com/trevorhauter/nvtrev/wiki/Troubleshooting)
