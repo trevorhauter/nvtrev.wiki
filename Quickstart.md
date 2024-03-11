@@ -2,5 +2,12 @@ Wanna get nvTrev up and running on your machine? It's easy! Here's how...
 
 DISCLAIMER: These instructions are specifically what I did on my ubuntu machine. Some variation may apply. I will update this later to make this more resilient 
 
+- Clone this directory into your nvim config location (for me it's ~/.config/nvim)
 - Install NeoVim https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
 - Install Packer (package manager) https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
+- Install the packer plugins 
+    - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
+    - "Source" the file `:so`
+    - Install your packages! `:PackerSync`
+
+You're all set! You can now use nvTrev!
