@@ -17,16 +17,20 @@ Alright, let's get to it!
     - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
     - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
-- `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
-- `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
+- Harpoon
+    - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
+    - `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
 - `<C-h>` UNBOUND
 - `<C-s>` UNBOUND
-- `<leader>gs` Opens git using fugitive
-- `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
-- `<C-n>` - Toggles nvim tree (https://github.com/nvim-tree/nvim-tree.lua?tab=readme-ov-file#commands)
-- `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
-- `<C-t>` collapses the nvim tree recursively. 
-- `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
+- Fugitive
+    - `<leader>gs` Opens git using fugitive
+- Undotree
+    - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
+- NvimTree
+    - `<C-n>` - Toggles nvim tree
+    - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
+    - `<C-t>` collapses the nvim tree recursively. 
+    - `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
