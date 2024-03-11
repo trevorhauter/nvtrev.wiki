@@ -9,7 +9,7 @@ NOTE: Before we get started listing the custom bindings for this config, let's c
 Alright, let's get to it!
 - `<leader>` = space bar
 - `<C-p>` = ctrl + p
-- `<S-e> = shift + e
+- `<S-e>` = shift + e
 
 ## Custom key bindings for nvTrev :)
 - `<leader>pv` - Exit the file and explore the file tree using netrw (nvims default file tree viewer)
