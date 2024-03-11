@@ -1,3 +1,8 @@
-Problem: When installing https://github.com/nvim-tree/nvim-tree.lua, my icons were bugged as heck! 
+# Known (and solved!) problems
+- nvim-tree icons don't work
 
-Solution: I found this thread that resolved it https://github.com/nvim-tree/nvim-tree.lua/issues/1773
+
+***
+### Problem: nvim-tree icons don't work
+-  Solution:
+- First, nerd font wasn't installed https://github.com/ryanoasis/nerd-fonts
