@@ -23,8 +23,14 @@ Alright, let's get to it!
 - `<C-n>` Opens file 3 on the harpoon list
 - `<C-s>` Opens file 4 on the harpoon list
 - `<leader>gs` Opens git using fugitive
-- `<leader>ci` Comments out the highlighted/current line in vim. (This is the default binding of the plugin nerdcommenter I believe)
 - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
+- `<leader>ci` Comments out the highlighted/current line in vim. (This is the default binding of the plugin nerdcommenter I believe)
+- `g?` - Opens up all of the key bindings for nvim tree
+- `<C-v> - Opens up the file you have selected in nvim tree in a vertical split
+- `ctrl+w+w` switches to the next vim window open if you have multiple open
+- `"_d` - deletes text without yanking (copying) the highlighted text
+- `Ctrl-w h` Move to the window on the left
+- `Ctrl-w l`   " Move to the split on the right
