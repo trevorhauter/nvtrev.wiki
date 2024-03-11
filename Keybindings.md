@@ -22,3 +22,9 @@ Alright, let's get to it!
 - `<C-t>` Opens file 2 on the harpoon list
 - `<C-n>` Opens file 3 on the harpoon list
 - `<C-s>` Opens file 4 on the harpoon list
+- `<leader>gs` Opens git using fugitive
+- `<leader>ci` Comments out the highlighted/current line in vim. (This is the default binding of the plugin nerdcommenter I believe)
+- `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
+
+## Helpful key bindings and things to remember
+- I'll fill this out later for now just look at https://vimsheet.com
