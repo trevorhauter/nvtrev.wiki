@@ -18,12 +18,13 @@ Alright, let's get to it!
 - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
 - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
 - `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
-- `<C-h>` Opens file 1 on the harpoon list
-- `<C-t>` Opens file 2 on the harpoon list
-- `<C-n>` Opens file 3 on the harpoon list
-- `<C-s>` Opens file 4 on the harpoon list
+- `<C-h>` UNBOUND
+- `<C-s>` UNBOUND
 - `<leader>gs` Opens git using fugitive
 - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
+- `<C-n>` - Toggles nvim tree (https://github.com/nvim-tree/nvim-tree.lua?tab=readme-ov-file#commands)
+- `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
+- `<C-t>collapses the nvim tree recursively. 
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
