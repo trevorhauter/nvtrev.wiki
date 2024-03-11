@@ -1,1 +1,1 @@
-Welcome to the nvtrev wiki!
+Welcome to the nvtrev wiki! This isn't close to finish yet. I'm still tweaking my config so focusing on that first. I'll be adding bits and pieces as I go.
