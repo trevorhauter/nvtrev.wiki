@@ -29,8 +29,12 @@ Alright, let's get to it!
 - I'll fill this out later for now just look at https://vimsheet.com
 - `<leader>ci` Comments out the highlighted/current line in vim. (This is the default binding of the plugin nerdcommenter I believe)
 - `g?` - Opens up all of the key bindings for nvim tree
-- `<C-v>` - Opens up the file you have selected in nvim tree in a vertical split
+- `<C-v>` - Opens up the file you have selected in nvim tree in a vertical split (this creates a new window)
+- `<C-t>` - Opens the file you have selected in nvim tree in a new tab
 - `ctrl+w+w` switches to the next vim window open if you have multiple open
 - `"_d` - deletes text without yanking (copying) the highlighted text
 - `Ctrl-w h` Move to the window on the left
 - `Ctrl-w l`   " Move to the split on the right
+- `<gt>` Switch to next tab
+- `<gT>` Switch to previous tab
+- `<2gt>` Switch to the 2nd tab (replace the # with what you want)
