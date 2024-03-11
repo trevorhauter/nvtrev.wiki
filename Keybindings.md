@@ -1,7 +1,6 @@
 ## What to expect
 This entire repo is geared towards beginners (like me). It contains all of the info I wish I had handy when I started. Here you can see the custom re-mappings that we have done for this config, as well as some default keybindings that I find helpful to have written down. This is intended for beginners like me. I'm going to list out exactly what I wish I had on hand!
 
-## First off, here's a quick dictionary of what some keybindings translate to...
 This may be obvious to some, but it wasn't for me!
 You will see key bindings written in a few ways. For the custom key bindings, I'm going to write them the way that we actually write the binding in our lua config. For the generic key bindings, I'm going to write it the same way it would appear on a site like https://vimsheet.com
 
