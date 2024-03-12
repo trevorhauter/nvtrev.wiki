@@ -19,6 +19,7 @@ Alright, let's get to it!
 - **Harpoon**
     - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
     - `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
+    - `<C-h>` Clears the harpoon list
 - **Fugitive**
     - `<leader>gs` Opens git using fugitive
 - **Undotree**
@@ -30,7 +31,6 @@ Alright, let's get to it!
     - `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
-    - `<C-h>` UNBOUND
     - `<C-s>` UNBOUND
 
 ## Helpful key bindings and things to remember
