@@ -12,8 +12,4 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - Install your packages! `:PackerSync`
 
 ### If you are going to program C++
-- You need to tell clangd where your C++ libraries are!
-- I'm on linux and g++ is my compiler so I'm using that
-- To find out where your libraries are... I ran this `gcc -xc++ -E -v -` And it told me where my libraries were! (near the end of the output)
-- Go into your lsp.lua file and update the list of "includepath" for clangd with your files and then you can code c++. You're welcome!
-You're all set! You can now use nvTrev!
+- https://github.com/neovim/nvim-lspconfig/issues/1162
