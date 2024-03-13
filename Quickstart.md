@@ -12,4 +12,4 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - Install your packages! `:PackerSync`
 
 ### If you are going to program C++
-- https://github.com/neovim/nvim-lspconfig/issues/1162
+- https://github.com/neovim/nvim-lspconfig/issues/1162#issuecomment-1574688719
