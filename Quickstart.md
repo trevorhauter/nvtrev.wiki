@@ -12,5 +12,5 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - Install your packages! `:PackerSync`
 
 ### If you are going to program C++
-- I had to add `export CPLUS_INCLUDE_PATH=/usr/include/c++/9:/usr/include/x86_64-linux-gnu/c++/9` to my bashrc. You may not need to. Also, make sure you update the # with your C++ version.
+- I had to add `export CPLUS_INCLUDE_PATH=/usr/include/c++/9:/usr/include/x86_64-linux-gnu/c++/9` to my bashrc. You may not need to. Also, make sure you update the # with your C++ version. `g++ --version` (if you're on linux)
 - https://github.com/neovim/nvim-lspconfig/issues/1162#issuecomment-1574688719
