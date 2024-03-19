@@ -29,6 +29,7 @@ Alright, let's get to it!
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
     - `<C-t>` collapses the nvim tree recursively. 
     - `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
+    - `<I>` Show ignored files
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
     - `<C-s>` UNBOUND
