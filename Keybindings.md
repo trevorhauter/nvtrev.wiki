@@ -30,6 +30,10 @@ Alright, let's get to it!
     - `<C-t>` collapses the nvim tree recursively. 
     - `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
     - `<I>` Show ignored files
+- **Gitgutter**
+    - `]c` Jump to next hunk
+    - `[c` Jump to previous hunk
+
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
     - `<C-s>` UNBOUND
