@@ -32,10 +32,11 @@ Alright, let's get to it!
 - **Gitgutter**
     - `]c` Jump to next hunk
     - `[c` Jump to previous hunk
+- **SymbolsOutline**
+    - `<C-s>` Open symbols outline on right pane
 
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
-    - `<C-s>` UNBOUND
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
