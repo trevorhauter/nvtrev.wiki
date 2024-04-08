@@ -2,6 +2,9 @@ Wanna get nvTrev up and running on your machine? It's easy! Here's how...
 
 DISCLAIMER: These instructions are specifically what I did on my ubuntu machine. Some variation may apply. I will update this later to make this more resilient 
 
+- If you are on macos you probably want to use something like iterm2 in order for the themes to work...
+    - https://iterm2.com/
+
 ### Instructions
 - Clone this directory into your nvim config location (for me it's ~/.config/nvim)
 - Install NeoVim https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
