@@ -15,6 +15,8 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
     - "Source" the file `:so`
     - Install your packages! `:PackerSync`
+- Install black (python autoformatter)
+    - `pip install black` (you will need to install python if it isn't already installed)
 
 ### If you are going to program C++
 - I had to add `export CPLUS_INCLUDE_PATH=/usr/include/c++/9:/usr/include/x86_64-linux-gnu/c++/9` to my bashrc. You may not need to. Also, make sure you update the # with your C++ version. `g++ --version` (if you're on linux)
