@@ -1,5 +1,6 @@
 # Known (and solved!) problems
 - [nvim-tree icons don't work!](https://github.com/trevorhauter/nvtrev/wiki/Troubleshooting#problem-nvim-tree-icons-dont-work)
+- [font looks strange on iterm2](https://github.com/trevorhauter/nvtrev/wiki/Troubleshooting#problem-font-looks-weird-on-iterm2)
 
 
 ***
