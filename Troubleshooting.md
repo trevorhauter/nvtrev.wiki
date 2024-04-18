@@ -5,7 +5,7 @@
 ***
 ### Problem: nvim-tree icons don't work
 -  Solution:
-    - First, nerd font wasn't installed https://github.com/ryanoasis/nerd-fonts
+    - First, nerd font wasn't installed https://www.nerdfonts.com/font-downloads
     - For Ubuntu, the one I used was UbuntuMono
 - Links:
     - https://vi.stackexchange.com/questions/40279/icons-are-not-showing-in-nvim-tree
