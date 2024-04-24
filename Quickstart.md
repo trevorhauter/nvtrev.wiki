@@ -6,7 +6,7 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - https://iterm2.com/
 
 ### Instructions
-- Clone this directory into your nvim config location (for me it's ~/.config/nvim)
+- Clone this repo into `~/.config/nvim`
 - Install NeoVim https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
 - Install Packer (package manager) https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
 - Install NPM (another package manger) 
