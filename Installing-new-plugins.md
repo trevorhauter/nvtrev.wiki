@@ -11,4 +11,4 @@ I go into my packer file (`nvim/lua/trevor_is_cool/packer.lua`) and do the follo
 - `:so` to "Shout it out" and use the file as a source (idk that's what the primeagen says)
 - `:PackerSync` and the plugin will install!
 
-That's it! It's really that simple! I haven't written any other wiki pages yet but when you see a command like `:w` that means you type the colon, and then w, and then hit enter. That's how vim commands work!
+That's it! It's really that simple!
