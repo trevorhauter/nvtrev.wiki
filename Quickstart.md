@@ -11,6 +11,8 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
 - Install Packer (package manager) https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
 - Install NPM (another package manger) 
     - MacOS https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
+- Install es-lint
+    - https://medium.com/@jimeno0/eslint-and-prettier-in-vim-neovim-7e45f85cf8f9
 - Install the packer plugins 
     - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
     - "Source" the file `:so`
