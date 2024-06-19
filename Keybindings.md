@@ -27,8 +27,8 @@ Alright, let's get to it!
     - `<C-n>` - Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
     - `<C-t>` collapses the nvim tree recursively. 
-    - `<A>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
-    - `<I>` Show ignored files
+    - `<S-a>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
+    - `<S-i>` Show ignored files
 - **Gitgutter**
     - `]c` Jump to next hunk
     - `[c` Jump to previous hunk
