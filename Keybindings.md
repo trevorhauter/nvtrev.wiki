@@ -29,6 +29,8 @@ Alright, let's get to it!
     - `<C-t>` collapses the nvim tree recursively. 
     - `<S-a>` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
     - `<S-i>` Show ignored files
+    - `<m>` Mark a file (for an action to be performed on)
+    - `<bmv>` Move marked files!
 - **Gitgutter**
     - `]c` Jump to next hunk
     - `[c` Jump to previous hunk
