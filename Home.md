@@ -2,4 +2,4 @@ Welcome to the nvtrev wiki! This is incomplete at the moment. Here's what we hav
 
 - [[Installing new plugins]]
 - [[Keybindings]]
-- [[Toubleshooting]]
+- [[Troubleshooting]]
