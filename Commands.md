@@ -10,4 +10,5 @@ Note: I think I make a distinction between [[Keybindings]] and Commands that not
 - `:ALEToggle` - toggles linting in a file for ALE (currently only used for javascript)
 
 
+## Sources
 1. https://www.geeksforgeeks.org/basic-vim-commands/
