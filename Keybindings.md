@@ -6,7 +6,7 @@ Here you can see the custom re-mappings that we have done for this config, as we
 
 For a quick, and probably better overview of vims default bindings, check out this resource: https://vimsheet.com
 
-Key bindings are written in the way they are actually set in our lua config. 
+Custom key bindings are written in the way they are actually set in our lua config. 
 (TODO: Update all of the keybindings to actually conform to this)
 
 ### Lua keybinding lingo explained
