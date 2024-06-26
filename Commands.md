@@ -7,7 +7,7 @@ Note: I think I make a distinction between [[Keybindings]] and Commands that not
 - `:q` - Quit the editor
 
 ## Plugin commands
-- ``
+- `:ALEToggle` - toggles linting in a file for ALE (currently only used for javascript)
 
 
 1. https://www.geeksforgeeks.org/basic-vim-commands/
