@@ -1,4 +1,5 @@
 ## What to expect
+NOTE: This is still a work in progress!
 Here you can see the custom re-mappings that we have done for this config, as well as some default keybindings that I find helpful to have written down.
 
 For a quick, and probably better overview of vims default bindings, check out this resource: https://vimsheet.com
