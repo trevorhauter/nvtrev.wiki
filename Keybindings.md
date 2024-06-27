@@ -7,7 +7,7 @@ Here you can see the custom re-mappings that we have done for this config, as we
 For a quick, and probably better overview of vims default bindings, check out this resource: https://vimsheet.com
 
 Custom key bindings are written in the way they are actually set in our lua config. 
-(TODO: Update all of the keybindings to actually conform to this)
+(TODO: Update all of the keybindings to actually conform to this. Also... Maybe I shouldn't write them as they appear in lua?)
 
 ### Lua keybinding lingo explained
 Before we get started listing the custom bindings for this config, let's clear up some lingo! When you see a lua key binding with a capital letter, that represents another key, not the actual letter. The letters are all lower case. (For example `<C-p>` = `ctrl + p`
