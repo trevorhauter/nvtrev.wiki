@@ -42,6 +42,7 @@ For a quick, and probably better overview of vims default bindings, check out th
     - `shift+tab` - Go to previous wiki link
     - `gll` - Increase the indentation of a list item
     - `glh` - Decrease the indentation of a list item
+    - `<leader>wr` - Rename current wiki file
 
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
