@@ -41,6 +41,7 @@ Alright, let's get to it!
     - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
 - **vim-wiki**
+    - `<leader>ww` - Open vim-wiki!
     - `<C-<space>` - Check a checkbox in vim-wiki
 - **Undotree**
     - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
