@@ -40,6 +40,8 @@ For a quick, and probably better overview of vims default bindings, check out th
     - `ctrl+<leader>` - Check a checkbox in vim-wiki
     - `tab` - Go to next wiki link
     - `shift+tab` - Go to previous wiki link
+    - `gll` - Increase the indentation of a list item
+    - `glh` - Decrease the indentation of a list item
 
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
