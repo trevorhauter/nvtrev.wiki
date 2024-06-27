@@ -17,18 +17,15 @@ Alright, let's get to it!
 - `<S-e>` = shift + e
 
 ## Custom key bindings for nvTrev :)
-- **Telescope**
-    - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
-    - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
-    - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+- **Fugitive**
+    - `<leader>gs` Opens git using fugitive
+- **Gitgutter**
+    - `]c` Jump to next hunk
+    - `[c` Jump to previous hunk
 - **Harpoon**
     - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
     - `<S-e>` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
     - `<C-h>` Clears the harpoon list
-- **Fugitive**
-    - `<leader>gs` Opens git using fugitive
-- **Undotree**
-    - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
 - **NvimTree**
     - `<C-n>` - Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
@@ -37,11 +34,19 @@ Alright, let's get to it!
     - `<S-i>` Show ignored files
     - `<m>` Mark a file (for an action to be performed on)
     - `<bmv>` Move marked files!
-- **Gitgutter**
-    - `]c` Jump to next hunk
-    - `[c` Jump to previous hunk
 - **SymbolsOutline**
     - `<C-s>` Open symbols outline on right pane
+- **Telescope**
+    - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
+    - `<C-p>` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
+    - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+- **vim-wiki**
+    - `<C-<space>` - Check a checkbox in vim-wiki
+- **Undotree**
+    - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
+
+
+
 
 - **Unbound** (I keep this here so I can have some easy keys that I know are available)
     - `<leader>pv` - UNBOUND
