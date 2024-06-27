@@ -43,6 +43,7 @@ Alright, let's get to it!
 - **vim-wiki**
     - `<leader>ww` - Open vim-wiki!
     - `<C-<space>` - Check a checkbox in vim-wiki
+    - `<tab>` - Go to next wiki link
 - **Undotree**
     - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
 
