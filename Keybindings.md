@@ -27,8 +27,6 @@ For a quick, and probably better overview of vims default bindings, check out th
     - `shift+i` Show ignored files
     - `m` Mark a file (for an action to be performed on)
     - `bmv` Move marked files!
-- **quick-scope**
-    - `<leader>qs` - Toggle quickscope
 - **SymbolsOutline**
     - `ctrl+s` Open symbols outline on right pane
 - **Telescope**
