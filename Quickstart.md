@@ -5,7 +5,7 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
 - If you are on macos you probably want to use something like iterm2 in order for the themes to work...
     - https://iterm2.com/
 
-### Instructions
+# Instructions
 - Clone this repo into `~/.config/nvim` (create it if it doesn't exist)
 - Install NeoVim
     - Linux - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
@@ -15,6 +15,13 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - MacOS https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
 - Install es-lint
     - https://medium.com/@jimeno0/eslint-and-prettier-in-vim-neovim-7e45f85cf8f9
+- Install nerd fonts
+    - https://www.nerdfonts.com/font-downloads
+    - Linux (Ubuntu specifically)
+        - Install nerd font https://www.nerdfonts.com/font-downloads (I used UbuntuMono)
+    - MacOS
+        - `brew install --cask font-ubuntu-mono-nerd-font` 
+        - NOTE: You can use whatever font you want, but I recommend a mono font if using itemr2
 - Install the packer plugins 
     - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
     - "Source" the file `:so`
