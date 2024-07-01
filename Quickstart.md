@@ -7,6 +7,7 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
 
 # Instructions
 - Clone this repo into `~/.config/nvim` (create it if it doesn't exist)
+    - Note: Make sure to clone without project folder like this `git clone $url .`
 - Install NeoVim
     - Linux - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
     - MacOS - https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux
