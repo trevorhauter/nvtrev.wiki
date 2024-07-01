@@ -19,6 +19,7 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - https://www.nerdfonts.com/font-downloads
     - Linux (Ubuntu specifically)
         - Install nerd font https://www.nerdfonts.com/font-downloads (I used UbuntuMono)
+        - https://bytexd.com/how-to-install-nerd-fonts-on-linux/
     - MacOS
         - `brew install --cask font-ubuntu-mono-nerd-font` 
         - NOTE: You can use whatever font you want, but I recommend a mono font if using itemr2
