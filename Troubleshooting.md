@@ -11,6 +11,7 @@
         - For Ubuntu, the one I used was UbuntuMono
     - MacOS
         - Nerd fonts can be installed with Brew!
+        - https://techviewleo.com/install-nerd-fonts-on-linux-macos/
 - Links:
     - https://vi.stackexchange.com/questions/40279/icons-are-not-showing-in-nvim-tree
     - https://bytexd.com/how-to-install-nerd-fonts-on-linux/
