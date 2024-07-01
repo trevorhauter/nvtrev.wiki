@@ -7,7 +7,9 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
 
 ### Instructions
 - Clone this repo into `~/.config/nvim` (create it if it doesn't exist)
-- Install NeoVim https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
+- Install NeoVim
+    - Linux - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
+    - MacOS - https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux
 - Install Packer (package manager) https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
 - Install NPM (another package manger) 
     - MacOS https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
