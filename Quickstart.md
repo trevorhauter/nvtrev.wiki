@@ -3,11 +3,15 @@
 
 
 # Quickstart tutorial for nvtrev
+
+
 ## Install NeoVim
 - Linux - `sudo apt-get install neovim`
     - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
 - MacOS - `brew install neovim`
     - https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux
+
+
 ## Clone the repo
 Create a directory for our neovim config, cd into it, and clone this repo there
 ```
@@ -15,7 +19,13 @@ mkdir ~/.config/nvim # This is where the neovim configuration lives by default
 cd ~/.config/nvim
 git clone $URL . # This clones our project into the directory without the project folder
 ```
-- Install Packer (package manager) https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
+
+
+## Install Packer (package manager)
+- Linux/MacOs - `git clone --depth 1 https://github.com/wbthomason/packer.nvim\
+ ~/.local/share/nvim/site/pack/packer/start/packer.nvim`
+- https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
+
 - Install NPM (another package manger) 
     - MacOS https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
 - Install es-lint
