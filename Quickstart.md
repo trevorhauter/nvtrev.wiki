@@ -17,6 +17,10 @@ brew install neovim
 ```
 - Read more: https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux
 
+If you don't have brew
+- Install it: https://brew.sh/
+- Or check out my config with more information https://github.com/trevorhauter/macos-config/blob/main/README.md
+
 
 # Clone the repo
 Create a directory for our neovim config, cd into it, and clone this repo there
