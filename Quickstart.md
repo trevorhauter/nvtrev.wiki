@@ -37,7 +37,9 @@ Read more: https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
 
 # Install es-lint
 #### Linux or MacOS
-```npm install --save-dev eslint eslint-config-airbnb```
+```
+npm install --save-dev eslint eslint-config-airbnb
+```
 Read more: 
 - Air bnbs eslint: https://github.com/airbnb/javascript
 - Information on eslints integration with neovim: https://medium.com/@jimeno0/eslint-and-prettier-in-vim-neovim-7e45f85cf8f9
@@ -60,19 +62,20 @@ brew install --cask font-ubuntu-mono-nerd-font
 
 # Install Packer (package manager)
 #### Linux or MacOs 
-```git clone --depth 1 https://github.com/wbthomason/packer.nvim\
+```
+git clone --depth 1 https://github.com/wbthomason/packer.nvim\
  ~/.local/share/nvim/site/pack/packer/start/packer.nvim
 ```
-Read more: https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
-NOTE: Packer is no longer maintained. An issue has been created to migrate away: https://github.com/trevorhauter/nvtrev/issues/8
+- Read more: https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
+#### NOTE: Packer is no longer maintained. An issue has been created to migrate away: https://github.com/trevorhauter/nvtrev/issues/8
 
 
 # Install the packer plugins 
+#### NOTE: This is currently less than ideal and will be fixed. But this works!
 - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
 - "Source" the file `:so`
 - Install your packages! `:PackerSync`
 - If you get an error opening neovim because it's searching packages you can do this...
-    - `cd ~/.config` Go to your config dir
     - `mv ~/.config/nvim ~/.config/nvim-temp` Rename neovim directory
     - `nvim ~/.config/nvim-temp/lua/trev_is_cool/packer.lua` Open your temp dir
     - Run `:so` to source the file and then `:PackerSync` to install all of the plugins
