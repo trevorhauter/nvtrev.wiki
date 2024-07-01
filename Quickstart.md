@@ -1,16 +1,23 @@
-Wanna get nvTrev up and running on your machine? It's easy! Here's how...
+## Quickstart tutorial for nvtrev
 
-DISCLAIMER: These instructions are specifically what I did on my ubuntu machine. Some variation may apply. I will update this later to make this more resilient 
+#### NOTE: If you are on mac, I strongly recommend you use iterm2 for this config.
+Below is my current configuration for MacOS
+- https://github.com/trevorhauter/macos-config
 
-- If you are on macos you probably want to use something like iterm2 in order for the themes to work...
-    - https://iterm2.com/
 
 # Instructions
-- Clone this repo into `~/.config/nvim` (create it if it doesn't exist)
-    - Note: Make sure to clone without project folder like this `git clone $url .`
-- Install NeoVim
-    - Linux - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
-    - MacOS - https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux
+## Install NeoVim
+- Linux - `sudo apt-get install neovim`
+    - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
+- MacOS - `brew install neovim`
+    - https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux
+## Clone the repo
+Create a directory for our neovim config, cd into it, and clone this repo there
+```
+mkdir ~/.config/nvim # This is where the neovim configuration lives by default
+cd ~/.config/nvim
+git clone $URL . # This clones our project into the directory without the project folder
+```
 - Install Packer (package manager) https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
 - Install NPM (another package manger) 
     - MacOS https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
