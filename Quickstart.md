@@ -1,11 +1,8 @@
-## Quickstart tutorial for nvtrev
-
-#### NOTE: If you are on mac, I strongly recommend you use iterm2 for this config.
-Below is my current configuration for MacOS
+#### NOTE: If you are on mac, I strongly recommend you use iterm2 for this config. You can see my use case below
 - https://github.com/trevorhauter/macos-config
 
 
-# Instructions
+# Quickstart tutorial for nvtrev
 ## Install NeoVim
 - Linux - `sudo apt-get install neovim`
     - https://github.com/neovim/neovim/blob/master/INSTALL.md#debian
