@@ -23,6 +23,7 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - MacOS
         - `brew install --cask font-ubuntu-mono-nerd-font` 
         - NOTE: You can use whatever font you want, but I recommend a mono font if using itemr2
+        - Update the font in iterm2 to the newly downloaded font!
 - Install the packer plugins 
     - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
     - "Source" the file `:so`
