@@ -31,6 +31,15 @@ DISCLAIMER: These instructions are specifically what I did on my ubuntu machine.
     - Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
     - "Source" the file `:so`
     - Install your packages! `:PackerSync`
+    - If you get an error opening neovim because it's searching packages you can do this...
+        - `cd ~/.config` Go to your config dir
+        - `mv nvim nvim-temp` Rename neovim directory
+        - nvim ~/.config/nvim-temp/lua/trev_is_cool/packer.lua` Open your temp dir
+        - Run `:so` to source the file and then `:PackerSync` to install all of the plugins
+        - `:qa!` Quit neovim
+        - `mv nvim-temp nvim` Rename neovim directory to original name
+        - Relaunch neovim. You should be good to go. I need to fix the default behavior for this...
+          
 - Install black (python autoformatter)
     - `pip install black` (you will need to install python if it isn't already installed)
 
