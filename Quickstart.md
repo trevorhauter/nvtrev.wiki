@@ -64,6 +64,17 @@ brew install --cask font-ubuntu-mono-nerd-font
 - Update the font in iterm2 to the newly downloaded font!
 
 
+# Install ripgrep
+#### MacOs
+```
+brew install ripgrep
+```
+#### Linux 
+```
+sudo apt-get install ripgrep
+```
+Read more: https://github.com/BurntSushi/ripgrep
+
 # Install Packer (package manager)
 #### Linux or MacOs 
 ```
