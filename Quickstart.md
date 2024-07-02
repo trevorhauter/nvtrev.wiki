@@ -71,22 +71,17 @@ git clone --depth 1 https://github.com/wbthomason/packer.nvim\
  ~/.local/share/nvim/site/pack/packer/start/packer.nvim
 ```
 - Read more: https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
-#### NOTE: Packer is no longer maintained. An issue has been created to migrate away: https://github.com/trevorhauter/nvtrev/issues/8
+#### NOTE: Packer is no longer maintained. 
+- An issue has been created to migrate away: https://github.com/trevorhauter/nvtrev/issues/8
+- It still works great in the meantime so don't worry!
+
 
 
 # Install the packer plugins 
-#### NOTE: This is currently less than ideal and will be fixed. But this works!
-- Open the packer file in nvim `nvim ~/.config/nvim/lua/trev_is_cool/packer.lua`
-- "Source" the file `:so`
-- Install your packages! `:PackerSync`
-- If you get an error opening neovim because it's searching packages you can do this...
-    - `mv ~/.config/nvim ~/.config/nvim-temp` Rename neovim directory
-    - `nvim ~/.config/nvim-temp/lua/trev_is_cool/packer.lua` Open your temp dir
-    - Run `:so` to source the file and then `:PackerSync` to install all of the plugins
-    - `:qa!` Quit neovim
-    - `rm -rf ~/.config/nvim` Remove the old dir
-    - `mv ~/.config/nvim-temp ~/.config/nvim` Rename neovim directory to original name
-    - Relaunch neovim. You should be good to go. I need to fix the default behavior for this...
+```
+# If this command doesn't work as expected, remove `> /dev/null 2&1` to view the full output
+nvim --headless -c 'autocmd User PackerComplete quitall' -c 'PackerSync' > /dev/null 2>&1
+```
           
 # Install black (python autoformatter)
 ```
