@@ -23,7 +23,7 @@ For a quick, and probably better overview of vims default bindings, check out th
     - `ctrl+n` - Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
     - `ctrl+t` collapses the nvim tree recursively. 
-    - `shift+a` (while focusing on the nvim-tree) toggles auto-width on nvim-tree
+    - `ctrl+a` toggles auto-width on nvim-tree
     - `shift+i` Show ignored files
     - `m` Mark a file (for an action to be performed on)
     - `bmv` Move marked files!
