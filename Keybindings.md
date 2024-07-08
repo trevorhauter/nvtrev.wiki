@@ -12,13 +12,19 @@ For a quick, and probably better overview of vims default bindings, check out th
 ## Custom key bindings for nvTrev :)
 - **Fugitive**
     - `<leader>gs` Opens git using fugitive
+
 - **Gitgutter**
     - `]c` Jump to next hunk
     - `[c` Jump to previous hunk
+
 - **Harpoon**
     - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
     - `shift+e` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
     - `ctrl+h>` Clears the harpoon list
+
+- **nerdcommenter**
+    - `<leader>ci` Comments/uncomments the highlighted/current line in vim
+
 - **NvimTree**
     - `ctrl+n` - Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
@@ -27,14 +33,22 @@ For a quick, and probably better overview of vims default bindings, check out th
     - `shift+i` Show ignored files
     - `m` Mark a file (for an action to be performed on)
     - `bmv` Move marked files!
+    - `g?` - When nvim tree is focused, open a legend of all keybindings for nvim tree!
+
 - **SymbolsOutline**
     - `ctrl+s` Open symbols outline on right pane
+
 - **Telescope**
     - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
     - `ctrl+p` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+
 - **Undotree**
     - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
+
+- **vim-surround**
+    - Honestly you're best off looking at this https://github.com/tpope/vim-surround
+
 - **vim-wiki**
     - `<leader>ww` - Open vim-wiki!
     - `ctrl+<leader>` - Check a checkbox in vim-wiki
@@ -49,8 +63,6 @@ For a quick, and probably better overview of vims default bindings, check out th
 
 ## Helpful key bindings and things to remember
 - I'll fill this out later for now just look at https://vimsheet.com
-- `<leader>ci` Comments out the highlighted/current line in vim. (This is the default binding of the plugin nerdcommenter I believe)
-- `g?` - Opens up all of the key bindings for nvim tree
 - `ctrl+v` - Opens up the file you have selected in nvim tree in a vertical split (this creates a new window)
 - `ctrl+t` - Opens the file you have selected in nvim tree in a new tab
 - `ctrl+w+w` switches to the next vim window open if you have multiple open
