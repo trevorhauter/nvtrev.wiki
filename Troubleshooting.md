@@ -1,6 +1,7 @@
 # Known (and solved!) problems
-- [nvim-tree icons don't work!](https://github.com/trevorhauter/nvtrev/wiki/Troubleshooting#problem-nvim-tree-icons-dont-work)
-- [font looks strange on iterm2](https://github.com/trevorhauter/nvtrev/wiki/Troubleshooting#problem-font-looks-weird-on-iterm2)
+- [nvim-tree icons don't work!](#problem-nvim-tree-icons-dont-work)
+- [font looks strange on iterm2](#problem-font-looks-weird-on-iterm2)
+- [Problems with C++ LSP](problems-with-c-lsp)
 
 
 ***
@@ -21,3 +22,7 @@
     - You need a font that is mono spaced
 - Links:
     - https://www.reddit.com/r/webdev/comments/8darbn/weird_font_rendering_in_iterm2_on_macos/
+
+### Problems with C++ LSP
+- I had to add `export CPLUS_INCLUDE_PATH=/usr/include/c++/9:/usr/include/x86_64-linux-gnu/c++/9` to my bashrc. You may not need to. Also, make sure you update the # with your C++ version. `g++ --version` (if you're on linux)
+- https://github.com/neovim/nvim-lspconfig/issues/1162#issuecomment-1574688719
