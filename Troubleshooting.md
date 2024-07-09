@@ -1,7 +1,7 @@
 # Known (and solved!) problems
 - [nvim-tree icons don't work!](#problem-nvim-tree-icons-dont-work)
 - [font looks strange on iterm2](#problem-font-looks-weird-on-iterm2)
-- [Problems with C++ LSP](problems-with-c-lsp)
+- [Problems with C++ LSP](problems-with-c++-lsp)
 
 
 ***
