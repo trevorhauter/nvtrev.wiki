@@ -22,6 +22,9 @@ For a quick, and probably better overview of vims default bindings, check out th
     - `shift+e` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
     - `ctrl+h>` Clears the harpoon list
 
+- **lsp-zero**
+    - https://lsp-zero.netlify.app/v4.x/autocomplete.html
+
 - **nerdcommenter**
     - `<leader>ci` Comments/uncomments the highlighted/current line in vim
 
