@@ -46,6 +46,9 @@ For a quick, and probably better overview of vims default bindings, check out th
 - **Undotree**
     - `<leader>u` Brings up "undotree" (I'm going to be honest I've never used this)
 
+- **vim-matchup**
+    - `g%` Switch between the corresponding tag/elements
+
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
 
